@@ -1,0 +1,63 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2a$10$XwQQqtUxHdDwCIPp00I7AeNDrS4mXHIb5wb1N0Ai5G7nVXIeyNXSi"
+    }
+  ],
+  "about": {
+    "id": 1,
+    "name": "prallabh prasad khatua",
+    "title": "Web Developer",
+    "description": "I am learning web development and building projects like this custom CMS portfolio."
+  },
+  "skills": [
+    {
+      "id": 1765037443944,
+      "name": "HTML & CSS",
+      "level": "Intermediate"
+    },
+    {
+      "id": 1765037466112,
+      "name": "JavaScript",
+      "level": "Beginner"
+    },
+    {
+      "id": 1765037486824,
+      "name": "API Testing (Postman)",
+      "level": "Intermediate"
+    },
+    {
+      "id": 1765037506673,
+      "name": "Python / Speech to text",
+      "level": "Beginner"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1765037596680,
+      "title": "Speech to Text App",
+      "description": "A small app that converts audio to text using an API."
+    },
+    {
+      "id": 1765037616440,
+      "title": "API Testing Project",
+      "description": "I tested different API endpoints using Postman and wrote test cases."
+    }
+  ],
+  "blogs": [],
+  "experience": [],
+  "testimonials": [],
+  "services": [],
+  "messages": [
+    {
+      "id": 1765037725328,
+      "name": "prallabh prasad khatua",
+      "email": "khatuaprallabh87970@gmail.com",
+      "message": "This is a test message from my portfolio site.",
+      "createdAt": "2025-12-06T16:15:25.328Z"
+    }
+  ],
+  "media": []
+}
